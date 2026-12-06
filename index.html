@@ -1,24 +1,82 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Loom of Fates: Odyssey</title><link rel="icon" href="./icon.png">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Loom of Fates: Odyssey · RKNYC Studio</title>
+<meta name="description" content="Pull the lever, summon heroes of myth, and hold the deck against the monsters of the Odyssey. A roguelike auto-battler for iPhone and iPad, coming soon to the App Store.">
+<meta property="og:title" content="Loom of Fates: Odyssey"><meta property="og:description" content="Pull the lever, summon heroes of myth, and hold the deck against the monsters of the Odyssey."><meta property="og:type" content="website">
+<meta name="theme-color" content="#0b0e14"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
 <style>
-:root { --bg: #0b0e14; --panel: #151b2a; --gold: #ffd25a; --ink: #e9dfc8; --muted: #b9ab8e; --line: #b0853a; }
+@font-face { font-family: "Loom Px"; src: url(fonts/pixelify-sans-700.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Loom Letters"; src: url(fonts/loom-letters-700.woff2) format("woff2"); font-weight: 700; unicode-range: U+0042, U+0043, U+0045, U+005A, U+0063, U+0065, U+0066; }
+:root { --bg: #0b0e14; --panel: #151b2a; --gold: #ffd25a; --ink: #e9dfc8; --muted: #b9ab8e; --line: #b0853a;
+  --px: "Loom Letters", "Loom Px", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
-header { text-align: center; margin-bottom: 28px; }
-header img { width: min(360px, 80vw); image-rendering: pixelated; }
-nav { display: flex; gap: 18px; justify-content: center; margin-top: 10px; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; overflow-wrap: break-word; }
 a { color: var(--gold); }
-.card { background: var(--panel); border: 2px solid var(--line); border-radius: 10px; padding: 8px 22px 18px; }
-h1 { color: var(--gold); font-size: 26px; line-height: 1.25; } h2 { color: var(--gold); font-size: 19px; margin: 26px 0 4px; }
-p { margin: 8px 0; } i { color: var(--muted); font-style: normal; font-size: 15px; }
-footer { text-align: center; color: var(--muted); font-size: 14px; margin-top: 28px; }
-</style></head><body><main>
-<header><a href="./"><img src="./logo.png" alt="Loom of Fates: Odyssey"></a>
-<nav><a href="./support/">Support</a><a href="./privacy/">Privacy</a></nav></header>
-<div class="card"><h1>Loom of Fates: Odyssey</h1>
-<p>A roguelike auto-battler on the wine-dark sea of Greek myth. Pull the lever, summon heroes of myth to your ship's lanes, and hold the deck against the monsters of the Odyssey. For iPhone and iPad.</p>
-<p>Need help? Email <a href="mailto:rknyc.studio.help@gmail.com">rknyc.studio.help@gmail.com</a>.</p></div>
-<footer>© 2026 RKNYC Studio</footer>
-</main></body></html>
+img { max-width: 100%; height: auto; }
+.tbc { display: inline-block; border: 1px dashed var(--line); border-radius: 6px; padding: 0 8px; color: var(--muted); font-size: 0.92em; }
+.tbc::before { content: "To come: "; color: var(--gold); }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 18px; }
+.hero { text-align: center; padding: 34px 0 30px; image-rendering: pixelated;
+  background: linear-gradient(180deg, rgba(11,14,20,.3) 0%, rgba(11,14,20,.62) 45%, rgba(11,14,20,.8) 78%, var(--bg) 100%), #1b2a33 url(sky.webp) center top / cover no-repeat; }
+.hero .logo { display: block; width: min(560px, 90vw); margin: 0 auto; filter: drop-shadow(0 4px 10px rgba(0,0,0,.55)); }
+.pitch { font: 700 22px/1.35 var(--px); color: var(--ink); max-width: 640px; margin: 18px auto 20px; text-shadow: 0 2px 6px #000, 0 0 2px #000; letter-spacing: .3px; text-wrap: balance; }
+.badge { display: inline-block; margin: 0; padding: 12px 22px; border: 2px solid var(--gold); border-radius: 12px; background: rgba(11,14,20,.85);
+  color: var(--gold); font: 700 18px/1.2 var(--px); letter-spacing: .4px; }
+.sub { margin: 14px 0 0; color: var(--ink); font-size: 16px; text-shadow: 0 1px 4px #000; }
+h2 { font: 700 24px/1.25 var(--px); color: var(--gold); text-align: center; margin: 0 0 16px; letter-spacing: .4px; }
+section { padding: 26px 0; }
+.trailer .slot { position: relative; max-width: 880px; margin: 0 auto; aspect-ratio: 16 / 9; display: flex; flex-direction: column; align-items: center;
+  justify-content: center; gap: 12px; border: 2px dashed var(--line); border-radius: 12px; background: var(--panel); color: var(--muted); text-align: center; padding: 12px; }
+.trailer video { display: block; width: 100%; max-width: 880px; height: auto; margin: 0 auto; border: 2px solid var(--line); border-radius: 12px; background: #000; }
+.trailer .play { width: 0; height: 0; border-style: solid; border-width: 18px 0 18px 30px; border-color: transparent transparent transparent var(--gold); margin-left: 8px; }
+.shots ul { list-style: none; margin: 0 -18px; padding: 4px 18px 12px; display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch; scrollbar-width: thin; }
+.shots li { flex: 0 0 min(62vw, 250px); scroll-snap-align: center; }
+.shots img, .shots .ph { display: block; width: 100%; height: auto; aspect-ratio: 1320 / 2868; border-radius: 14px; border: 2px solid var(--line); background: var(--panel); }
+.shots .ph { display: flex; align-items: center; justify-content: center; padding: 10px; text-align: center; }
+.features { display: grid; grid-template-columns: 1fr; gap: 14px; }
+.feature { background: var(--panel); border: 2px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+.feature h3 { font: 700 20px/1.25 var(--px); color: var(--gold); margin: 0 0 6px; letter-spacing: .3px; }
+.feature p { margin: 0; }
+.price p { max-width: 680px; margin: 0 auto; text-align: center; font-size: 18px; }
+footer { border-top: 1px solid #2a3247; padding: 22px 0 34px; text-align: center; color: var(--muted); font-size: 15px; }
+footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 6px; margin-bottom: 8px; }
+footer nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; font-size: 17px; }
+footer p { margin: 4px 0; }
+@media (min-width: 720px) {
+  .hero { padding: 56px 0 46px; } .pitch { font-size: 28px; } .badge { font-size: 20px; }
+  .features { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 1000px) {
+  .shots ul { margin: 0; padding: 4px 0 0; overflow: visible; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+  .features { grid-template-columns: repeat(4, 1fr); }
+}
+</style></head><body>
+<header class="hero"><div class="wrap">
+<h1 style="margin:0"><img class="logo" src="logo.png" alt="Loom of Fates: Odyssey" width="688" height="271"></h1>
+<p class="pitch">Pull the lever, summon heroes of myth, and hold the deck against the monsters of the Odyssey.</p>
+<p class="badge">Coming soon to the App Store</p>
+<p class="sub">For iPhone and iPad · Free to start</p>
+</div></header>
+<main>
+<section class="trailer" aria-label="Trailer"><div class="wrap"><video controls playsinline preload="none" poster="trailer.jpg" width="1280" height="720" src="trailer.mp4" aria-label="Trailer: a pull of the Loom, a Weave, a battle and Scylla &amp; Charybdis"></video></div></section>
+<section class="shots" aria-label="Screenshots"><div class="wrap"><h2>From the voyage</h2><ul><li><img src="screenshots/1_title.jpg" alt="The title screen: an Odyssey on a slot-machine Loom" width="1320" height="2868" loading="lazy" decoding="async"></li>
+<li><img src="screenshots/2_loom.jpg" alt="The Loom: spin to summon heroes of myth" width="1320" height="2868" loading="lazy" decoding="async"></li>
+<li><img src="screenshots/3_battle.jpg" alt="A battle: hold three lanes against the monsters of the sea" width="1320" height="2868" loading="lazy" decoding="async"></li>
+<li><img src="screenshots/4_crew.jpg" alt="A crew at its best: heroes at ★5, Talismans and the Godlike title" width="1320" height="2868" loading="lazy" decoding="async"></li>
+<li><img src="screenshots/5_boss.jpg" alt="A boss rises: Scylla, Hades and the Cyclops wait" width="1320" height="2868" loading="lazy" decoding="async"></li>
+<li><img src="screenshots/6_daily.jpg" alt="The Daily Voyage: a new mission every day, the same for every player" width="1320" height="2868" loading="lazy" decoding="async"></li>
+<li><img src="screenshots/7_season.jpg" alt="Odyssey Challenges: the Season Trial and the week's featured Challenge" width="1320" height="2868" loading="lazy" decoding="async"></li>
+<li><img src="screenshots/8_home.jpg" alt="The Homecoming: the voyage won, the crew comes home to Ithaca" width="1320" height="2868" loading="lazy" decoding="async"></li></ul></div></section>
+<section aria-label="Features"><div class="wrap features"><div class="feature"><h3>Spin the Loom</h3><p>All eight lines of the 3x3 Loom pay. Each line of matching symbols summons a hero to your ship, and matching lines merge into stronger ones.</p></div>
+<div class="feature"><h3>Command the deck</h3><p>Three lanes, each a grid of its own: spears and beasts up front, archers and casters behind. Then set sail and watch them fight.</p></div>
+<div class="feature"><h3>Weave your heroes</h3><p>Weave two heroes into one to raise its Thread Count. At every new star, each of 27 heroes chooses one of two paths.</p></div>
+<div class="feature"><h3>A voyage every day</h3><p>The Daily Voyage is the same for every player and ranked on Game Center, with a featured Odyssey Challenge each week.</p></div></div></section>
+<section class="price"><div class="wrap"><p>Three voyages free, then a one-time unlock opens the full game for good. No ads, no energy timers, and nothing for sale touches the Loom's odds.</p></div></section>
+</main>
+<footer><div class="wrap">
+<nav><a href="https://rarekicksnyc.github.io/loomoffates/privacy/">Privacy</a><a href="https://rarekicksnyc.github.io/loomoffates/support/">Support</a><a href="press/">Press kit</a><a href="mailto:rknyc.studio.help@gmail.com">Contact</a></nav>
+<p>rknyc.studio.help@gmail.com</p><p>© 2026 RKNYC Studio</p>
+</div></footer>
+</body></html>

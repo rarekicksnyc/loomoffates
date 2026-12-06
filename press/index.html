@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loom of Fates: Odyssey · Press Kit</title><meta name="description" content="The Fates spin. You choose what they weave. A roguelike auto-battler on the wine-dark sea of Greek myth, for iPhone and iPad."><meta name="robots" content="noindex">
+<link rel="icon" href="icon.png">
+<style>
+@font-face { font-family: "Loom Px"; src: url(fonts/pixelify-sans-700.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Loom Letters"; src: url(fonts/loom-letters-700.woff2) format("woff2"); font-weight: 700; unicode-range: U+0042, U+0043, U+0045, U+005A, U+0063, U+0065, U+0066; }
+:root { --bg: #0b0e14; --panel: #151b2a; --gold: #ffd25a; --ink: #e9dfc8; --muted: #b9ab8e; --line: #b0853a;
+  --px: "Loom Letters", "Loom Px", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; overflow-wrap: break-word; }
+a { color: var(--gold); }
+img { max-width: 100%; height: auto; }
+.tbc { display: inline-block; border: 1px dashed var(--line); border-radius: 6px; padding: 0 8px; color: var(--muted); font-size: 0.92em; }
+.tbc::before { content: "To come: "; color: var(--gold); }
+main { max-width: 860px; margin: 0 auto; padding: 28px 16px 64px; }
+header { text-align: center; margin-bottom: 24px; }
+header img { width: min(420px, 86vw); image-rendering: pixelated; }
+header h1 { font: 700 30px/1.2 var(--px); color: var(--gold); margin: 14px 0 6px; letter-spacing: 0.5px; }
+header p { color: var(--ink); margin: 0 auto 16px; max-width: 600px; }
+.btns { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.btn { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 18px; border: 2px solid var(--line); border-radius: 10px;
+  background: var(--panel); color: var(--gold); text-decoration: none; font-weight: 600; }
+.btn.primary { background: var(--gold); color: var(--bg); border-color: var(--gold); }
+nav.toc { display: flex; flex-wrap: wrap; gap: 6px 16px; justify-content: center; margin: 18px 0 0; font-size: 15px; }
+section.card { background: var(--panel); border: 2px solid var(--line); border-radius: 10px; padding: 6px 22px 16px; margin: 0 0 18px; }
+h2 { font: 700 22px/1.25 var(--px); color: var(--gold); margin: 14px 0 8px; letter-spacing: 0.4px; }
+p { margin: 8px 0; } ul { margin: 8px 0; padding-left: 22px; } li { margin: 6px 0; } b { color: var(--gold); }
+table.facts { width: 100%; border-collapse: collapse; table-layout: fixed; }
+table.facts th, table.facts td { text-align: left; vertical-align: top; padding: 8px 0; border-top: 1px solid #2a3247; }
+table.facts tr:first-child th, table.facts tr:first-child td { border-top: 0; }
+table.facts th { width: 34%; padding-right: 14px; color: var(--muted); font-weight: 600; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 14px; margin: 14px 0 6px; }
+.grid.art { grid-template-columns: repeat(2, minmax(0, 240px)); }
+figure { margin: 0; display: flex; flex-direction: column; gap: 6px; }
+figure .art { display: flex; align-items: center; justify-content: center; aspect-ratio: 1320 / 2868; background: #0f1420; border: 1px solid #2a3247;
+  border-radius: 8px; overflow: hidden; }
+figure.wide .art { aspect-ratio: 4 / 3; padding: 10px; } figure .art img { display: block; width: 100%; height: 100%; object-fit: contain; }
+figure.wide .art img { image-rendering: pixelated; }
+figure .art .tbc { margin: 10px; text-align: center; }
+figcaption { font-size: 14px; line-height: 1.4; color: var(--muted); } figcaption a { font-weight: 600; }
+footer { text-align: center; color: var(--muted); font-size: 14px; margin-top: 28px; }
+@media (max-width: 540px) {
+  table.facts, table.facts tbody, table.facts tr, table.facts th, table.facts td { display: block; width: 100%; }
+  table.facts th { padding: 10px 0 0; border-top: 1px solid #2a3247; } table.facts td { padding: 0 0 10px; border-top: 0; }
+  table.facts tr:first-child th { border-top: 0; }
+  section.card { padding: 4px 16px 14px; } .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+</style></head><body><main>
+<header><img src="logo.png" alt="Loom of Fates: Odyssey" width="688" height="271">
+<h1>Press Kit</h1><p>The Fates spin. You choose what they weave. A roguelike auto-battler on the wine-dark sea of Greek myth, for iPhone and iPad.</p>
+<div class="btns"><a class="btn primary" href="loom-of-fates-press-kit.zip" download>Download the press kit (.zip)</a><a class="btn" href="fact-sheet.md" download>Fact sheet (text)</a></div>
+<nav class="toc"><a href="#fact-sheet">Fact sheet</a><a href="#in-short">In short</a><a href="#about-the-game">About the game</a><a href="#features">Features</a><a href="#key-numbers">Key numbers</a><a href="#links">Links</a><a href="#for-creators">For creators</a><a href="#assets">Assets</a><a href="#about-rknyc-studio">About RKNYC Studio</a></nav></header>
+<section class="card" id="fact-sheet"><h2>Fact sheet</h2>
+<table class="facts"><tbody><tr><th scope="row">Developer</th><td>RKNYC Studio</td></tr><tr><th scope="row">Platform</th><td>iPhone and iPad</td></tr><tr><th scope="row">Release</th><td>Coming soon to the App Store</td></tr><tr><th scope="row">Price</th><td>Free download: three voyages free, then a one-time unlock ($2.99 US) opens the full game for good</td></tr><tr><th scope="row">Genre</th><td>Roguelike auto-battler, strategy</td></tr><tr><th scope="row">Players</th><td>Single player, plays offline; Daily, Season Trial and Endless Sea leaderboards on Game Center</td></tr><tr><th scope="row">Language</th><td>English</td></tr><tr><th scope="row">Art</th><td>Made with AI image tools, then cleaned up, cut and animated in our own pipeline</td></tr><tr><th scope="row">Age rating</th><td><span class="tbc" title="To be filled in">as App Store Connect sets it</span></td></tr><tr><th scope="row">Press contact</th><td><a href="mailto:rknyc.studio.help@gmail.com">rknyc.studio.help@gmail.com</a></td></tr></tbody></table></section>
+<section class="card" id="in-short"><h2>In short</h2>
+<p>Loom of Fates: Odyssey is a roguelike auto-battler set on the wine-dark sea of Greek myth. Pull the lever of a 3x3 Loom to summon heroes of myth, place them across your ship's deck, Weave them into stronger heroes, then set sail and watch them hold the deck against the monsters of the Odyssey.</p></section>
+<section class="card" id="about-the-game"><h2>About the game</h2>
+<p>Each voyage is 20 waves across four regions of the Odyssey, from the Stormy Aegean Crossing to the gates of Tartarus. Before every wave you pull the lever of the Loom, a 3x3 grid of reels in which all eight lines pay: each line of matching symbols summons a hero to your ship, and matching lines merge into stronger summons. Nudge a reel, Unravel a whole row or column, and Weave two heroes into one to raise its Thread Count.</p>
+<p>Then the crew fights on its own. Your ship has three lanes, each a small grid of its own: spears and beasts up front, archers and casters behind. The choices go on while the wave plays out (a Captain's power, Omens, a Rally) and after it, with a Boon after every wave, Talismans from Circe's Sanctum and a choice of two paths at every new star.</p>
+<p>A boss waits at the end of each region: Polyphemus the Cyclops, the Siren Matriarch, Scylla &amp; Charybdis and Hades, each with a rival who may sail in its place. Win, and the crew comes home to Ithaca; beyond lie the Endless Sea and Typhon's Storm Leviathan.</p>
+<p>Every day brings a Daily Voyage, a mission of 5 to 15 waves with the same factions, Loom and boss for every player, ranked on Game Center. A featured Odyssey Challenge each week, a Season Trial every four weeks, ten Trials, eight Captains, the Seer's Wheel and 71 Labors give every voyage something more to sail for.</p>
+<p>Loom of Fates: Odyssey is free to start: three voyages free, then a one-time unlock. There are no ads and no energy timers, and nothing for sale touches the Loom or its odds.</p></section>
+<section class="card" id="features"><h2>Features</h2>
+<ul><li><b>Spin the Loom.</b> All eight lines of the 3x3 Loom pay, and matching lines merge into stronger summons. Nudge a reel or Unravel a row or column to chase the line you need.</li><li><b>Command the deck.</b> Three lanes, each a grid: who stands in front and who shoots from behind decides the fight. A forecast shows what each wave brings before you set sail.</li><li><b>Weave your heroes.</b> Weave two heroes into one to raise its Thread Count. At every new star from ★2 to ★5, each hero chooses one of two paths.</li><li><b>Decide mid-battle.</b> Captain powers, Omens and a Rally while the wave plays out; a Boon after every wave; 96 Talismans and 13 Omens to bend each voyage your way.</li><li><b>The monsters of the Odyssey.</b> Elite foes, shifting battle lines and ten bosses, from Polyphemus the Cyclops to Hades &amp; the Underworld Armada.</li><li><b>A voyage for everyone.</b> The Daily Voyage is the same for every player and ranked on Game Center; a featured Odyssey Challenge each week and a Season Trial every four weeks.</li><li><b>Every voyage a tale.</b> Each voyage earns an epithet and a Hero of the Voyage, with its turning points ready to share.</li><li><b>Plays anywhere.</b> 16-bit-style pixel art, portrait and landscape, game controllers, VoiceOver, plays offline, progress kept in iCloud.</li></ul></section>
+<section class="card" id="key-numbers"><h2>Key numbers</h2>
+<table class="facts"><tbody><tr><th scope="row">Factions</th><td>6: Ithacan Crew, Olympian Blessed, Aegean Abyss, Stygian Underworld, Forge of Hephaestus, Wild Beasts &amp; Monsters</td></tr><tr><th scope="row">Heroes</th><td>27: 24 across the factions, plus 3 Mythics (Odysseus, Athena, Poseidon)</td></tr><tr><th scope="row">Hero paths</th><td>216: two choices at each of ★2, ★3, ★4 and ★5 for every hero</td></tr><tr><th scope="row">Waves</th><td>20 across 4 regions, then the Endless Sea</td></tr><tr><th scope="row">Foes</th><td>24, with elites from wave 3</td></tr><tr><th scope="row">Bosses</th><td>10: 4 region bosses, 4 rivals, the Suitors of Ithaca and Typhon's Storm Leviathan</td></tr><tr><th scope="row">Talismans</th><td>96, with 5 Rites for sets of three</td></tr><tr><th scope="row">Omens</th><td>13</td></tr><tr><th scope="row">Treasures of Olympus</th><td>7</td></tr><tr><th scope="row">Boons</th><td>21: 8 Wave Boons, 13 Boss Boons</td></tr><tr><th scope="row">Captains</th><td>8, each with a power of their own</td></tr><tr><th scope="row">Trials</th><td>10, plus 5 Odyssey Challenges</td></tr><tr><th scope="row">Seer's Wheel</th><td>75 upgrades between voyages</td></tr><tr><th scope="row">Labors</th><td>71, as Game Center achievements</td></tr><tr><th scope="row">Weather</th><td>6 kinds that change the fight</td></tr></tbody></table></section>
+<section class="card" id="links"><h2>Links</h2>
+<ul><li>App Store: <span class="tbc" title="To be filled in">link once the app is live</span></li><li>Website: <a href="https://rarekicksnyc.github.io/loomoffates/">rarekicksnyc.github.io/loomoffates</a></li><li>Privacy policy: <a href="https://rarekicksnyc.github.io/loomoffates/privacy/">rarekicksnyc.github.io/loomoffates/privacy</a></li><li>Support: <a href="https://rarekicksnyc.github.io/loomoffates/support/">rarekicksnyc.github.io/loomoffates/support</a> or <a href="mailto:rknyc.studio.help@gmail.com">rknyc.studio.help@gmail.com</a></li></ul></section>
+<section class="card" id="for-creators"><h2>For creators</h2>
+<p>Streaming, making videos or writing about games? We are glad to share the game before release through Apple's TestFlight. Email <a href="mailto:rknyc.studio.help@gmail.com">rknyc.studio.help@gmail.com</a> with your name or channel and where you plan to cover it, and we will send an invite as places allow.</p>
+<p>You may stream, record and monetize videos of Loom of Fates: Odyssey. No need to ask; a link to the App Store page is appreciated.</p></section>
+<section class="card" id="assets"><h2>Assets</h2>
+<ul><li>Logo: logo.png (688x271, transparent PNG)</li><li>App icon: icon.png (1024x1024 PNG)</li><li>Screenshots: 8 for iPhone (1320x2868) and 8 for iPad (2064x2752): the title, the Loom, a battle, a crew at five stars, a boss, the Daily Voyage, the Season Trial, the Homecoming</li><li>Trailers: trailer.mp4 (30 s, 1080x1920, for phones) and trailer-wide.mp4 (30 s, 1920x1080), both with the game's own sound</li></ul>
+<div class="grid art"><figure class="wide"><div class="art"><img src="logo.png" alt="Loom of Fates: Odyssey logo" loading="lazy"></div><figcaption><a href="logo.png" download>Logo</a> · 688x271 · 202 KB</figcaption></figure>
+<figure class="wide"><div class="art"><img src="icon.png" alt="App icon" loading="lazy"></div><figcaption><a href="icon.png" download>App icon</a> · 1024x1024 · 178 KB</figcaption></figure></div><div class="grid"><figure class="shot"><div class="art"><img src="screenshots/1_title.png" alt="The title screen: an Odyssey on a slot-machine Loom" loading="lazy"></div><figcaption><a href="screenshots/1_title.png" download>The title screen</a> · 1320x2868 · 1,884 KB</figcaption></figure>
+<figure class="shot"><div class="art"><img src="screenshots/2_loom.png" alt="The Loom: spin to summon heroes of myth" loading="lazy"></div><figcaption><a href="screenshots/2_loom.png" download>The Loom</a> · 1320x2868 · 1,777 KB</figcaption></figure>
+<figure class="shot"><div class="art"><img src="screenshots/3_battle.png" alt="A battle: hold three lanes against the monsters of the sea" loading="lazy"></div><figcaption><a href="screenshots/3_battle.png" download>A battle</a> · 1320x2868 · 2,066 KB</figcaption></figure>
+<figure class="shot"><div class="art"><img src="screenshots/4_crew.png" alt="A crew at its best: heroes at ★5, Talismans and the Godlike title" loading="lazy"></div><figcaption><a href="screenshots/4_crew.png" download>A crew at its best</a> · 1320x2868 · 1,906 KB</figcaption></figure>
+<figure class="shot"><div class="art"><img src="screenshots/5_boss.png" alt="A boss rises: Scylla, Hades and the Cyclops wait" loading="lazy"></div><figcaption><a href="screenshots/5_boss.png" download>A boss rises</a> · 1320x2868 · 2,027 KB</figcaption></figure>
+<figure class="shot"><div class="art"><img src="screenshots/6_daily.png" alt="The Daily Voyage: a new mission every day, the same for every player" loading="lazy"></div><figcaption><a href="screenshots/6_daily.png" download>The Daily Voyage</a> · 1320x2868 · 1,563 KB</figcaption></figure>
+<figure class="shot"><div class="art"><img src="screenshots/7_season.png" alt="Odyssey Challenges: the Season Trial and the week's featured Challenge" loading="lazy"></div><figcaption><a href="screenshots/7_season.png" download>Odyssey Challenges</a> · 1320x2868 · 1,732 KB</figcaption></figure>
+<figure class="shot"><div class="art"><img src="screenshots/8_home.png" alt="The Homecoming: the voyage won, the crew comes home to Ithaca" loading="lazy"></div><figcaption><a href="screenshots/8_home.png" download>The Homecoming</a> · 1320x2868 · 1,157 KB</figcaption></figure>
+<figure class="shot"><div class="art"><a href="video/trailer.mp4"><img src="video/trailer.jpg" alt="The trailer" loading="lazy"></a></div><figcaption>Trailer: <a href="video/trailer.mp4" download>vertical</a> · 38,757 KB; <a href="video/trailer-wide.mp4" download>16:9</a> · 37,414 KB</figcaption></figure></div><p>iPad screenshots (2064x2752): <a href="screenshots/ipad_1_title.png" download>The title screen</a> · <a href="screenshots/ipad_2_loom.png" download>The Loom</a> · <a href="screenshots/ipad_3_battle.png" download>A battle</a> · <a href="screenshots/ipad_4_crew.png" download>A crew at its best</a> · <a href="screenshots/ipad_5_boss.png" download>A boss rises</a> · <a href="screenshots/ipad_6_daily.png" download>The Daily Voyage</a> · <a href="screenshots/ipad_7_season.png" download>Odyssey Challenges</a> · <a href="screenshots/ipad_8_home.png" download>The Homecoming</a></p></section>
+<section class="card" id="about-rknyc-studio"><h2>About RKNYC Studio</h2>
+<p>Loom of Fates: Odyssey is made by RKNYC Studio, an independent creative studio: mobile games and apps, websites and custom sneakers.</p></section>
+<footer>© 2026 RKNYC Studio · Press kit draft</footer>
+</main></body></html>
