@@ -14,7 +14,7 @@ The Fates spin. You choose what they weave. A roguelike tower defense strategy a
 | Players | Single player, plays offline; Daily, Season Trial and Endless Sea leaderboards on Game Center |
 | Language | English |
 | Art | Made with AI image tools, then cleaned up, cut and animated in our own pipeline |
-| Age rating | [TBC: as App Store Connect sets it] |
+| Age rating | 17+ on the App Store (18 in Australia, Brazil and France), for frequent simulated gambling: the Loom is a slot-style summon, no real money |
 | Press contact | [rknyc.studio.help@gmail.com](mailto:rknyc.studio.help@gmail.com) |
 
 ## In short
