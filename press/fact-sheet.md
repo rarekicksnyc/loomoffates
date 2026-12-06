@@ -1,6 +1,6 @@
 # Loom of Fates: Odyssey · Press Kit
 
-The Fates spin. You choose what they weave. A roguelike auto-battler on the wine-dark sea of Greek myth, for iPhone and iPad.
+The Fates spin. You choose what they weave. A roguelike tower defense strategy auto-battler in the Greek mythic deep sea, for iPhone and iPad.
 
 ## Fact sheet
 
@@ -10,7 +10,7 @@ The Fates spin. You choose what they weave. A roguelike auto-battler on the wine
 | Platform | iPhone and iPad |
 | Release | Coming soon to the App Store |
 | Price | Free download: three voyages free, then a one-time unlock ($2.99 US) opens the full game for good |
-| Genre | Roguelike auto-battler, strategy |
+| Genre | Roguelike tower defense strategy auto-battler |
 | Players | Single player, plays offline; Daily, Season Trial and Endless Sea leaderboards on Game Center |
 | Language | English |
 | Art | Made with AI image tools, then cleaned up, cut and animated in our own pipeline |
@@ -19,7 +19,7 @@ The Fates spin. You choose what they weave. A roguelike auto-battler on the wine
 
 ## In short
 
-Loom of Fates: Odyssey is a roguelike auto-battler set on the wine-dark sea of Greek myth. Pull the lever of a 3x3 Loom to summon heroes of myth, place them across your ship's deck, Weave them into stronger heroes, then set sail and watch them hold the deck against the monsters of the Odyssey.
+Loom of Fates: Odyssey is a roguelike tower defense strategy auto-battler set in the Greek mythic deep sea. Pull the lever of a 3x3 Loom to summon heroes of myth, place them across your ship's deck, Weave them into stronger heroes, then set sail and watch them hold the deck against the monsters of the Odyssey.
 
 ## About the game
 
